@@ -28,7 +28,15 @@ To publish a free blog, follow these steps:-
 
 ![](https://github.com/vito1211/final-work-1/blob/main/plan%20discuss%20picture.png)
 
-8. Ignoring all the plans, the users are required to click on start with a free Website
+8. Ignoring all the plans, the users are required to click on start with a free Website.
+
+![](https://github.com/vito1211/final-work-1/blob/main/website%20start%20picture.png)
+
+9. Then the user lands on the website Set-Up page.
+
+10. The first step would be on to set a webiste name and a tagline and then click on save option in the top right corner.
+
+
 
 
 
