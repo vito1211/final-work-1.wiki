@@ -34,7 +34,15 @@ To publish a free blog, follow these steps:-
 
 9. Then the user lands on the website Set-Up page.
 
-10. The first step would be on to set a webiste name and a tagline and then click on save option in the top right corner.
+10. The first step would be on to set a website name and a tagline and then click on save option in the top right corner.
+
+![](https://github.com/vito1211/final-work-1/blob/main/general%20settings%20page.png)
+
+11. Language setting, menu bar, logo, layout design, font size, different pages can be updated by the user.
+
+12. As the users wish to create a blog.
+
+
 
 
 
