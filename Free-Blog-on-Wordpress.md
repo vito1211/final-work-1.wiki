@@ -16,7 +16,13 @@ To publish a free blog, follow these steps:-
 
 4. Press "Get Started" on the top-right corner.
 
-5. Once pressed, user would be asked to create a account using their gmail or mail ID.
+5. Once pressed, user would be asked to create a account using their Gmail or mail ID.
+
+![](https://github.com/vito1211/final-work-1/blob/main/Get%20started%20picture.png)
+
+6. Once all the details are filled, a Domain name has to be assigned.
+
+
 
 
 
