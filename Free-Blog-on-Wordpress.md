@@ -4,11 +4,21 @@
 
 To publish a free blog, follow these steps:-
 
-1. Start Desktop
+1. Start Desktop.
 
-1. Start chrome and type [wordpress.com](https://wordpress.com/) or just click on [link](https://wordpress.com/)
+1. Start chrome and type [wordpress.com](https://wordpress.com/) or just click on [link](https://wordpress.com/).
 
 ![](https://github.com/vito1211/final-work-1/blob/main/type%20picture.png)
 
-3. Once link is pressed, user lands on to the page below
+3. Once link is pressed, user lands on to the page below.
+
+![](https://github.com/vito1211/final-work-1/blob/main/enter%20picture.png)
+
+4. Press "Get Started" on the top-right corner.
+
+5. Once pressed, user would be asked to create a account using their gmail or mail ID.
+
+
+
+
 
