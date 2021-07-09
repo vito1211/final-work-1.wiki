@@ -48,6 +48,13 @@ To publish a free blog, follow these steps:-
 
 14. After the completion, when the site is ready to be launched. Press publish button in the top-right corner.
 
+![](https://github.com/vito1211/final-work-1/blob/main/Publish%20blog.png)
+
+15. Site is now launched.
+
+
+# THANK YOU
+
 
 
 
