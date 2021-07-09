@@ -22,6 +22,14 @@ To publish a free blog, follow these steps:-
 
 6. Once all the details are filled, a Domain name has to be assigned.
 
+![](https://github.com/vito1211/final-work-1/blob/main/domain%20picture.png)
+
+7. After the Domain name is assigned, Wordpress gives the option for free and paid websites.
+
+
+
+8. Ignoring all the plans, the users are required to click on start with a free Website
+
 
 
 
